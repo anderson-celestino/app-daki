@@ -1,0 +1,15 @@
+{
+  "name": "Dakí — Compre e venda em Itapajé",
+  "short_name": "Dakí",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fdf7ed",
+  "theme_color": "#fdf7ed",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
